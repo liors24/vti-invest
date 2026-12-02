@@ -2,12 +2,12 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 364.42,
-  "price_time": "2026-12-01T21:00:00+00:00",
+  "price": 364.74,
+  "price_time": "2026-12-02T16:51:10+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.925,
-  "change_week_pct": 2.576,
-  "change_month_pct": -1.924,
+  "change_day_pct": 0.088,
+  "change_week_pct": 3.08,
+  "change_month_pct": -1.422,
   "high_52w": 384.3,
   "history": [
     {
@@ -1013,6 +1013,10 @@
     {
       "d": "2026-12-01",
       "c": 364.42
+    },
+    {
+      "d": "2026-12-02",
+      "c": 364.74
     }
   ],
   "portfolio": {
@@ -1020,9 +1024,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.6207,
-    "pnl": -0.3561,
-    "pnl_pct": -3.569
+    "value": 9.6291,
+    "pnl": -0.3477,
+    "pnl_pct": -3.485
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1035,36 @@
   },
   "headlines": [
     {
+      "title": "Wall Street Is Sleeping on These 3 High-Yield REITs—And They Pay You Every 90 Days",
+      "link": "https://247wallst.com/investing/2026/12/02/wall-street-is-sleeping-on-these-3-high-yield-reits-and-they-pay-you-every-90-days/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-02T14:57:05+00:00"
+    },
+    {
       "title": "Is Jensen Huang Nvidia's biggest risk?",
       "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "date": "2026-12-01T21:44:35+00:00"
     },
     {
-      "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+      "title": "Elon Musk Is Putting SpaceX Shares Into Kids’ Trump Accounts, and Parents Are Rushing to Claim Them. Here’s What a Trump Account Could Be Worth When Today’s Newborn Turns 65",
+      "link": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-02T14:03:05+00:00"
+      "date": "2026-12-02T16:24:14+00:00"
     },
     {
-      "title": "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
-      "link": "https://www.fool.com/investing/2026/12/01/overlooked-etf-outperforming-market-2026-why-im-doubling-down/?.tsrc=rss",
+      "title": "Did Berkshire Really Beat The S&P 500?",
+      "link": "https://www.trefis.com/stock/brk.b/articles/630384/did-berkshire-really-beat-the-s-p-500/2026-12-02?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-01T20:20:02+00:00"
+      "date": "2026-12-02T15:20:56+00:00"
     },
     {
-      "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
-      "link": "https://247wallst.com/investing/2026/12/02/russell-2000-today-what-small-cap-investors-need-to-know-before-the-opening-bell/?.tsrc=rss",
+      "title": "Altria Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
+      "link": "https://247wallst.com/investing/2026/12/02/altria-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-02T14:15:35+00:00"
-    },
-    {
-      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-      "link": "https://247wallst.com/investing/2026/12/02/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-02T14:15:21+00:00"
+      "date": "2026-12-02T14:47:05+00:00"
     }
   ],
-  "updated_at": "2026-12-02T14:24:45.488223+00:00",
+  "updated_at": "2026-12-02T16:51:17.863232+00:00",
   "alerts": {}
 }
