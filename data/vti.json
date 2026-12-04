@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 364.87,
-  "price_time": "2026-12-03T21:00:00+00:00",
+  "price": 359.9,
+  "price_time": "2026-12-04T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.099,
-  "change_week_pct": 3.304,
-  "change_month_pct": -1.708,
+  "change_day_pct": -1.362,
+  "change_week_pct": 0.139,
+  "change_month_pct": -4.516,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-04",
-      "c": 337.09
-    },
     {
       "d": "2025-12-05",
       "c": 337.56
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-03",
       "c": 364.87
+    },
+    {
+      "d": "2026-12-04",
+      "c": 359.9
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.6326,
-    "pnl": -0.3442,
-    "pnl_pct": -3.45
+    "value": 9.5014,
+    "pnl": -0.4754,
+    "pnl_pct": -4.765
   },
   "signal": {
     "level": "ok",
@@ -1031,10 +1031,16 @@
   },
   "headlines": [
     {
-      "title": "Why Selling SPY For VOO Rarely Pays Off",
-      "link": "https://www.trefis.com/stock/spy/articles/630623/own-spy-with-a-big-gain-don-t-switch-to-voo/2026-12-02?.tsrc=rss",
+      "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
+      "link": "https://247wallst.com/investing/2026/12/04/sp-500-today-nvidia-getting-hit-by-openai-miss-washington-scrutiny/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-02T17:22:11+00:00"
+      "date": "2026-12-04T14:20:17+00:00"
+    },
+    {
+      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-04T14:09:31+00:00"
     },
     {
       "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
@@ -1043,24 +1049,18 @@
       "date": "2026-12-03T22:23:39+00:00"
     },
     {
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html?.tsrc=rss",
+      "title": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
+      "link": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-03T14:04:53+00:00"
+      "date": "2026-12-04T22:19:12+00:00"
     },
     {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "title": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
+      "link": "https://247wallst.com/personal-finance/2026/12/04/at-63-he-moves-800000-from-his-401k-into-a-sports-team-fund-teams-have-beaten-the-sp-500-for-20-years-after-manager-fees-a-plain-sp-500-fund-leaves-him-181000-richer-in-10-years/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-04T05:58:39+00:00"
-    },
-    {
-      "title": "Trump Says Economy Roaring at ‘Red-Hot’ Pace: ‘Too Bad the Numbers Weren’t Announced Before the Election’",
-      "link": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-04T01:30:05+00:00"
+      "date": "2026-12-04T20:02:56+00:00"
     }
   ],
-  "updated_at": "2026-12-04T10:41:17.022522+00:00",
+  "updated_at": "2026-12-04T23:07:11.056698+00:00",
   "alerts": {}
 }
