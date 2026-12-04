@@ -2,12 +2,12 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 364.9,
-  "price_time": "2026-12-03T20:59:59+00:00",
+  "price": 364.87,
+  "price_time": "2026-12-03T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.107,
-  "change_week_pct": 3.313,
-  "change_month_pct": -1.7,
+  "change_day_pct": 0.099,
+  "change_week_pct": 3.304,
+  "change_month_pct": -1.708,
   "high_52w": 384.3,
   "history": [
     {
@@ -1012,7 +1012,7 @@
     },
     {
       "d": "2026-12-03",
-      "c": 364.9
+      "c": 364.87
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.6334,
-    "pnl": -0.3434,
-    "pnl_pct": -3.442
+    "value": 9.6326,
+    "pnl": -0.3442,
+    "pnl_pct": -3.45
   },
   "signal": {
     "level": "ok",
@@ -1037,30 +1037,30 @@
       "date": "2026-12-02T17:22:11+00:00"
     },
     {
+      "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+      "link": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-03T22:23:39+00:00"
+    },
+    {
       "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Sharp Decline in Bitcoin Price",
       "link": "https://finance.yahoo.com/markets/crypto/articles/exchange-traded-funds-equity-futures-140453054.html?.tsrc=rss",
       "source": "Yahoo Finance",
       "date": "2026-12-03T14:04:53+00:00"
     },
     {
-      "title": "Elon Musk Is Putting SpaceX Shares Into Kids’ Trump Accounts, and Parents Are Rushing to Claim Them. Here’s What a Trump Account Could Be Worth When Today’s Newborn Turns 65",
-      "link": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-02T16:24:14+00:00"
+      "date": "2026-12-04T05:58:39+00:00"
     },
     {
-      "title": "Did Berkshire Really Beat The S&P 500?",
-      "link": "https://www.trefis.com/stock/brk.b/articles/630384/did-berkshire-really-beat-the-s-p-500/2026-12-02?.tsrc=rss",
+      "title": "Trump Says Economy Roaring at ‘Red-Hot’ Pace: ‘Too Bad the Numbers Weren’t Announced Before the Election’",
+      "link": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-02T15:20:56+00:00"
-    },
-    {
-      "title": "Holding Nvidia At $152? Some Recoveries Took Years",
-      "link": "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-03T15:46:59+00:00"
+      "date": "2026-12-04T01:30:05+00:00"
     }
   ],
-  "updated_at": "2026-12-03T21:01:48.305886+00:00",
+  "updated_at": "2026-12-04T10:41:17.022522+00:00",
   "alerts": {}
 }
