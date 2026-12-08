@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 359.9,
-  "price_time": "2026-12-04T21:00:00+00:00",
+  "price": 356.1,
+  "price_time": "2026-12-07T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -1.362,
-  "change_week_pct": 0.139,
-  "change_month_pct": -4.516,
+  "change_day_pct": -1.056,
+  "change_week_pct": -1.379,
+  "change_month_pct": -1.226,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-05",
-      "c": 337.56
-    },
     {
       "d": "2025-12-08",
       "c": 336.57
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-04",
       "c": 359.9
+    },
+    {
+      "d": "2026-12-07",
+      "c": 356.1
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.5014,
-    "pnl": -0.4754,
-    "pnl_pct": -4.765
+    "value": 9.401,
+    "pnl": -0.5758,
+    "pnl_pct": -5.771
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
-      "link": "https://247wallst.com/investing/2026/12/04/sp-500-today-nvidia-getting-hit-by-openai-miss-washington-scrutiny/?.tsrc=rss",
+      "title": "VTI Owns the Whole Market, but Your Money Mostly Goes to the Same Few Giants",
+      "link": "https://247wallst.com/investing/etf/2026/12/07/vti-owns-the-whole-market-but-your-money-mostly-goes-to-the-same-few-giants/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-04T14:20:17+00:00"
+      "date": "2026-12-07T14:04:09+00:00"
     },
     {
-      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+      "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
+      "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-04T14:09:31+00:00"
+      "date": "2026-12-07T09:18:05+00:00"
     },
     {
-      "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
+      "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+      "link": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-04T23:36:11+00:00"
+      "date": "2026-12-07T18:28:07+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+      "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
+      "link": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-04T22:58:08+00:00"
+      "date": "2026-12-07T17:07:27+00:00"
     },
     {
-      "title": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
-      "link": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/?.tsrc=rss",
+      "title": "Waiting For A Cheaper SPY Usually Lost To Buying",
+      "link": "https://www.trefis.com/stock/spy/articles/631901/waiting-for-a-cheaper-spy-usually-lost-to-buying/2026-12-07?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-04T22:19:12+00:00"
+      "date": "2026-12-07T13:39:03+00:00"
     }
   ],
-  "updated_at": "2026-12-05T02:56:17.539343+00:00",
+  "updated_at": "2026-12-08T05:39:17.601266+00:00",
   "alerts": {}
 }
