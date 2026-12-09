@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 356.1,
-  "price_time": "2026-12-07T21:00:00+00:00",
+  "price": 357.76,
+  "price_time": "2026-12-08T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -1.056,
-  "change_week_pct": -1.379,
-  "change_month_pct": -1.226,
+  "change_day_pct": 0.466,
+  "change_week_pct": -1.828,
+  "change_month_pct": -1.152,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-08",
-      "c": 336.57
-    },
     {
       "d": "2025-12-09",
       "c": 336.23
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-07",
       "c": 356.1
+    },
+    {
+      "d": "2026-12-08",
+      "c": 357.76
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.401,
-    "pnl": -0.5758,
-    "pnl_pct": -5.771
+    "value": 9.4449,
+    "pnl": -0.5319,
+    "pnl_pct": -5.331
   },
   "signal": {
     "level": "ok",
@@ -1031,10 +1031,16 @@
   },
   "headlines": [
     {
-      "title": "VTI Owns the Whole Market, but Your Money Mostly Goes to the Same Few Giants",
-      "link": "https://247wallst.com/investing/etf/2026/12/07/vti-owns-the-whole-market-but-your-money-mostly-goes-to-the-same-few-giants/?.tsrc=rss",
+      "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-07T14:04:09+00:00"
+      "date": "2026-12-08T20:05:01+00:00"
+    },
+    {
+      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-08T14:10:30+00:00"
     },
     {
       "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
@@ -1049,18 +1055,12 @@
       "date": "2026-12-07T17:07:27+00:00"
     },
     {
-      "title": "Waiting For A Cheaper SPY Usually Lost To Buying",
-      "link": "https://www.trefis.com/stock/spy/articles/631901/waiting-for-a-cheaper-spy-usually-lost-to-buying/2026-12-07?.tsrc=rss",
+      "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-07T13:39:03+00:00"
-    },
-    {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-08T06:01:26+00:00"
+      "date": "2026-12-09T01:35:10+00:00"
     }
   ],
-  "updated_at": "2026-12-08T07:09:09.804042+00:00",
+  "updated_at": "2026-12-09T02:31:11.127049+00:00",
   "alerts": {}
 }
