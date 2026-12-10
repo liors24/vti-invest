@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 357.76,
-  "price_time": "2026-12-08T21:00:00+00:00",
+  "price": 357.97,
+  "price_time": "2026-12-09T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.466,
-  "change_week_pct": -1.828,
-  "change_month_pct": -1.152,
+  "change_day_pct": 0.059,
+  "change_week_pct": -1.794,
+  "change_month_pct": -3.486,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-09",
-      "c": 336.23
-    },
     {
       "d": "2025-12-10",
       "c": 338.73
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-08",
       "c": 357.76
+    },
+    {
+      "d": "2026-12-09",
+      "c": 357.97
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.4449,
-    "pnl": -0.5319,
-    "pnl_pct": -5.331
+    "value": 9.4504,
+    "pnl": -0.5264,
+    "pnl_pct": -5.276
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
-      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
+      "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
+      "link": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-08T20:05:01+00:00"
+      "date": "2026-12-09T17:07:03+00:00"
     },
     {
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
+      "title": "Was JEPI's Calm 2022 Worth About $242,000?",
+      "link": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-08T14:10:30+00:00"
+      "date": "2026-12-09T21:15:13+00:00"
     },
     {
-      "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-      "link": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
+      "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
+      "link": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-07T18:28:07+00:00"
+      "date": "2026-12-09T15:16:20+00:00"
     },
     {
-      "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
-      "link": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/?.tsrc=rss",
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-07T17:07:27+00:00"
+      "date": "2026-12-09T14:20:48+00:00"
     },
     {
-      "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
-      "link": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "link": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-09T03:06:27+00:00"
+      "date": "2026-12-10T06:17:45+00:00"
     }
   ],
-  "updated_at": "2026-12-09T05:54:48.401615+00:00",
+  "updated_at": "2026-12-10T06:46:55.216569+00:00",
   "alerts": {}
 }
