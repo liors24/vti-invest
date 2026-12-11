@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 357.97,
-  "price_time": "2026-12-09T21:00:00+00:00",
+  "price": 347.49,
+  "price_time": "2026-12-10T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.059,
-  "change_week_pct": -1.794,
-  "change_month_pct": -3.486,
+  "change_day_pct": -2.928,
+  "change_week_pct": -4.763,
+  "change_month_pct": -5.969,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-10",
-      "c": 338.73
-    },
     {
       "d": "2025-12-11",
       "c": 339.87
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-09",
       "c": 357.97
+    },
+    {
+      "d": "2026-12-10",
+      "c": 347.49
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.4504,
-    "pnl": -0.5264,
-    "pnl_pct": -5.276
+    "value": 9.1737,
+    "pnl": -0.8031,
+    "pnl_pct": -8.05
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
-      "link": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/?.tsrc=rss",
+      "title": "Billionaire David Shaw’s D.E. Shaw Reported a $209 Billion 13F Portfolio, Down Less Than 1% From the Prior Quarter",
+      "link": "https://247wallst.com/investing/2026/12/10/billionaire-david-shaws-d-e-shaw-reported-a-209-billion-13f-portfolio-down-less-than-1-from-the-prior-quarter/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-09T17:07:03+00:00"
+      "date": "2026-12-10T14:31:58+00:00"
     },
     {
-      "title": "Was JEPI's Calm 2022 Worth About $242,000?",
-      "link": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss",
+      "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-09T21:15:13+00:00"
+      "date": "2026-12-11T00:12:25+00:00"
     },
     {
-      "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
-      "link": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-09T15:16:20+00:00"
+      "date": "2026-12-10T14:16:18+00:00"
     },
     {
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html?.tsrc=rss",
+      "title": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
+      "link": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-09T14:20:48+00:00"
+      "date": "2026-12-10T13:20:59+00:00"
     },
     {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "link": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-10T06:17:45+00:00"
+      "date": "2026-12-11T04:30:05+00:00"
     }
   ],
-  "updated_at": "2026-12-10T09:46:43.611156+00:00",
+  "updated_at": "2026-12-11T08:29:35.850904+00:00",
   "alerts": {}
 }
