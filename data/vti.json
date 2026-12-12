@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 347.49,
-  "price_time": "2026-12-10T21:00:00+00:00",
+  "price": 348.38,
+  "price_time": "2026-12-11T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -2.928,
-  "change_week_pct": -4.763,
-  "change_month_pct": -5.969,
+  "change_day_pct": 0.256,
+  "change_week_pct": -3.201,
+  "change_month_pct": -6.912,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-11",
-      "c": 339.87
-    },
     {
       "d": "2025-12-12",
       "c": 335.99
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-10",
       "c": 347.49
+    },
+    {
+      "d": "2026-12-11",
+      "c": 348.38
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.1737,
-    "pnl": -0.8031,
-    "pnl_pct": -8.05
+    "value": 9.1972,
+    "pnl": -0.7796,
+    "pnl_pct": -7.814
   },
   "signal": {
     "level": "ok",
@@ -1031,10 +1031,22 @@
   },
   "headlines": [
     {
-      "title": "Billionaire David Shaw’s D.E. Shaw Reported a $209 Billion 13F Portfolio, Down Less Than 1% From the Prior Quarter",
-      "link": "https://247wallst.com/investing/2026/12/10/billionaire-david-shaws-d-e-shaw-reported-a-209-billion-13f-portfolio-down-less-than-1-from-the-prior-quarter/?.tsrc=rss",
+      "title": "Broad market vs. sector ETF trade-offs: diversification, cost, and timing risk",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broad-market-vs-sector-etf-204542464.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-10T14:31:58+00:00"
+      "date": "2026-12-11T20:45:42+00:00"
+    },
+    {
+      "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
+      "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T19:08:16+00:00"
+    },
+    {
+      "title": "Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead",
+      "link": "https://247wallst.com/investing/2026/12/11/coca-cola-could-be-more-than-just-a-dividend-stock/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T13:17:54+00:00"
     },
     {
       "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
@@ -1043,24 +1055,12 @@
       "date": "2026-12-11T00:12:25+00:00"
     },
     {
-      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss",
+      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+      "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-10T14:16:18+00:00"
-    },
-    {
-      "title": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
-      "link": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-10T13:20:59+00:00"
-    },
-    {
-      "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-11T04:30:05+00:00"
+      "date": "2026-12-11T19:33:20+00:00"
     }
   ],
-  "updated_at": "2026-12-11T10:56:59.654194+00:00",
+  "updated_at": "2026-12-12T08:08:47.571663+00:00",
   "alerts": {}
 }
