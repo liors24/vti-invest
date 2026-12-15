@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 348.38,
-  "price_time": "2026-12-11T21:00:00+00:00",
+  "price": 344.55,
+  "price_time": "2026-12-14T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.256,
-  "change_week_pct": -3.201,
-  "change_month_pct": -6.912,
+  "change_day_pct": -1.099,
+  "change_week_pct": -3.243,
+  "change_month_pct": -7.533,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-12",
-      "c": 335.99
-    },
     {
       "d": "2025-12-15",
       "c": 335.33
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-11",
       "c": 348.38
+    },
+    {
+      "d": "2026-12-14",
+      "c": 344.55
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.1972,
-    "pnl": -0.7796,
-    "pnl_pct": -7.814
+    "value": 9.0961,
+    "pnl": -0.8807,
+    "pnl_pct": -8.827
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "Broad market vs. sector ETF trade-offs: diversification, cost, and timing risk",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broad-market-vs-sector-etf-204542464.html?.tsrc=rss",
+      "title": "America’s Richest 1% Are Now Worth $60 Trillion. They’re Doing Something Most Americans Aren’t.",
+      "link": "https://247wallst.com/investing/2026/12/14/americas-richest-1-are-now-worth-60-trillion-theyre-doing-something-most-americans-arent/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T20:45:42+00:00"
+      "date": "2026-12-14T16:14:06+00:00"
     },
     {
-      "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
-      "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/?.tsrc=rss",
+      "title": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
+      "link": "https://247wallst.com/personal-finance/2026/12/14/a-64-year-old-retiree-went-into-2008-with-15-of-her-500000-in-gold-stocks-fell-37-her-gold-rose-and-she-finished-31298-ahead-of-an-all-stock-portfolio/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T19:08:16+00:00"
+      "date": "2026-12-15T04:23:00+00:00"
     },
     {
-      "title": "Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead",
-      "link": "https://247wallst.com/investing/2026/12/11/coca-cola-could-be-more-than-just-a-dividend-stock/?.tsrc=rss",
+      "title": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
+      "link": "https://247wallst.com/investing/2026/12/15/oracle-just-fell-60-worse-than-the-sp-500-did-in-2008-retiring-in-2027-means-you-cant-wait-that-out/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T13:17:54+00:00"
+      "date": "2026-12-15T12:38:52+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss",
+      "title": "Keynes Said By 2030 We'd Be 4 To 8 Times Richer And Work 15 Hours A Week. We Got 7.9x And 34 Hours.",
+      "link": "https://www.trefis.com/stock/spy/articles/631235/keynes-said-by-2030-we-d-be-4-to-8-times-richer-and-work-15-hours-a-week-we-got-7-9x-and-3/2026-12-15?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T00:12:25+00:00"
+      "date": "2026-12-15T12:30:04+00:00"
     },
     {
-      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
-      "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss",
+      "title": "Is The Whole Stock Market Falling, Or Seven Giants?",
+      "link": "https://www.trefis.com/stock/spy/articles/634953/is-the-whole-stock-market-falling-or-seven-giants/2026-12-15?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-11T19:33:20+00:00"
+      "date": "2026-12-15T12:23:47+00:00"
     }
   ],
-  "updated_at": "2026-12-12T11:13:56.995002+00:00",
+  "updated_at": "2026-12-15T13:16:38.519348+00:00",
   "alerts": {}
 }
