@@ -2,12 +2,12 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 344.55,
-  "price_time": "2026-12-14T21:00:00+00:00",
+  "price": 343.71,
+  "price_time": "2026-12-15T15:29:03+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -1.099,
-  "change_week_pct": -3.243,
-  "change_month_pct": -7.533,
+  "change_day_pct": -0.244,
+  "change_week_pct": -3.927,
+  "change_month_pct": -7.383,
   "high_52w": 384.3,
   "history": [
     {
@@ -1013,6 +1013,10 @@
     {
       "d": "2026-12-14",
       "c": 344.55
+    },
+    {
+      "d": "2026-12-15",
+      "c": 343.71
     }
   ],
   "portfolio": {
@@ -1020,9 +1024,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.0961,
-    "pnl": -0.8807,
-    "pnl_pct": -8.827
+    "value": 9.0739,
+    "pnl": -0.9029,
+    "pnl_pct": -9.05
   },
   "signal": {
     "level": "ok",
@@ -1031,10 +1035,22 @@
   },
   "headlines": [
     {
-      "title": "America’s Richest 1% Are Now Worth $60 Trillion. They’re Doing Something Most Americans Aren’t.",
-      "link": "https://247wallst.com/investing/2026/12/14/americas-richest-1-are-now-worth-60-trillion-theyre-doing-something-most-americans-arent/?.tsrc=rss",
+      "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
+      "link": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-14T16:14:06+00:00"
+      "date": "2026-12-15T14:36:43+00:00"
+    },
+    {
+      "title": "Stock Market Today: Oracle Dampens Stocks’ Inflation Fears Before the Opening Bell",
+      "link": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-15T14:15:41+00:00"
+    },
+    {
+      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-12-15T13:19:10+00:00"
     },
     {
       "title": "A 64-Year-Old Retiree Went Into 2008 With 15% of Her $500,000 in Gold. Stocks Fell 37%, Her Gold Rose, and She Finished $31,298 Ahead of an All-Stock Portfolio",
@@ -1043,24 +1059,12 @@
       "date": "2026-12-15T04:23:00+00:00"
     },
     {
-      "title": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
-      "link": "https://247wallst.com/investing/2026/12/15/oracle-just-fell-60-worse-than-the-sp-500-did-in-2008-retiring-in-2027-means-you-cant-wait-that-out/?.tsrc=rss",
+      "title": "Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much.",
+      "link": "https://247wallst.com/investing/2026/12/15/warren-buffett-first-bought-bank-of-america-stock-in-2007-5000-invested-then-is-now-worth-this/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-15T12:38:52+00:00"
-    },
-    {
-      "title": "Keynes Said By 2030 We'd Be 4 To 8 Times Richer And Work 15 Hours A Week. We Got 7.9x And 34 Hours.",
-      "link": "https://www.trefis.com/stock/spy/articles/631235/keynes-said-by-2030-we-d-be-4-to-8-times-richer-and-work-15-hours-a-week-we-got-7-9x-and-3/2026-12-15?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-15T12:30:04+00:00"
-    },
-    {
-      "title": "Is The Whole Stock Market Falling, Or Seven Giants?",
-      "link": "https://www.trefis.com/stock/spy/articles/634953/is-the-whole-stock-market-falling-or-seven-giants/2026-12-15?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "date": "2026-12-15T12:23:47+00:00"
+      "date": "2026-12-15T14:38:23+00:00"
     }
   ],
-  "updated_at": "2026-12-15T13:16:38.519348+00:00",
+  "updated_at": "2026-12-15T15:29:04.728220+00:00",
   "alerts": {}
 }
