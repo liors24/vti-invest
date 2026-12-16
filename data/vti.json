@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 340.26,
-  "price_time": "2026-12-15T21:00:00+00:00",
+  "price": 343.82,
+  "price_time": "2026-12-16T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -1.245,
-  "change_week_pct": -4.892,
-  "change_month_pct": -8.313,
+  "change_day_pct": 1.046,
+  "change_week_pct": -3.953,
+  "change_month_pct": -5.622,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-16",
-      "c": 334.36
-    },
     {
       "d": "2025-12-17",
       "c": 330.71
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-15",
       "c": 340.26
+    },
+    {
+      "d": "2026-12-16",
+      "c": 343.82
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 8.9829,
-    "pnl": -0.9939,
-    "pnl_pct": -9.962
+    "value": 9.0768,
+    "pnl": -0.9,
+    "pnl_pct": -9.021
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
-      "link": "https://247wallst.com/investing/2026/12/15/wsj-says-retirees-are-60-in-stocks-its-really-a-handful-of-tech-giants-and-4-of-them-are-in-bear-markets/?.tsrc=rss",
+      "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
+      "link": "https://247wallst.com/investing/2026/12/16/your-target-date-fund-gets-safer-at-65-as-the-wsj-reports-your-brokerage-account-got-riskier-without-you-touching-it/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-15T18:41:39+00:00"
+      "date": "2026-12-16T22:28:56+00:00"
     },
     {
-      "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street’s AI Obsession to Thank.",
-      "link": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/?.tsrc=rss",
+      "title": "Can the Santa Claus Rally Break Its Three-Year Losing Streak?",
+      "link": "https://www.marketbeat.com/articles/can-the-santa-claus-rally-break-its-three-year-losing-streak/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-15T16:48:31+00:00"
+      "date": "2026-12-16T16:30:00+00:00"
     },
     {
-      "title": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
-      "link": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/?.tsrc=rss",
+      "title": "The S&P 500 Is Down Nearly 9% in a Month and Jim Cramer Has a Rule for Buying the Dip",
+      "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-down-nearly-9-in-a-month-and-jim-cramer-has-a-rule-for-buying-the-dip/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-15T16:43:34+00:00"
+      "date": "2026-12-16T14:47:07+00:00"
     },
     {
-      "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
-      "link": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400?.tsrc=rss",
+      "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+      "link": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-15T16:13:00+00:00"
+      "date": "2026-12-16T20:37:48+00:00"
     },
     {
-      "title": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
-      "link": "https://247wallst.com/investing/2026/12/15/the-3-million-retiree-and-nvidias-48-plunge-the-exact-nightmare-the-wall-street-journal-was-warning-about/?.tsrc=rss",
+      "title": "T. Rowe Price Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
+      "link": "https://247wallst.com/investing/2026/12/16/t-rowe-price-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-15T16:07:06+00:00"
+      "date": "2026-12-16T14:32:08+00:00"
     }
   ],
-  "updated_at": "2026-12-16T09:31:24.863164+00:00",
+  "updated_at": "2026-12-16T23:24:41.443904+00:00",
   "alerts": {}
 }
