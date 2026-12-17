@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 343.82,
-  "price_time": "2026-12-16T21:00:00+00:00",
+  "price": 354.71,
+  "price_time": "2026-12-17T20:59:59+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 1.046,
-  "change_week_pct": -3.953,
-  "change_month_pct": -5.622,
+  "change_day_pct": 3.167,
+  "change_week_pct": 2.078,
+  "change_month_pct": -1.521,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-17",
-      "c": 330.71
-    },
     {
       "d": "2025-12-18",
       "c": 333.25
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-16",
       "c": 343.82
+    },
+    {
+      "d": "2026-12-17",
+      "c": 354.71
     }
   ],
   "portfolio": {
@@ -1020,47 +1020,47 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.0768,
-    "pnl": -0.9,
-    "pnl_pct": -9.021
+    "value": 9.3643,
+    "pnl": -0.6125,
+    "pnl_pct": -6.139
   },
   "signal": {
-    "level": "ok",
-    "title": "אין צורך בפעולה",
-    "reason": "תנודות רגילות. האסטרטגיה לטווח ארוך לא משתנה בגלל שבוע אחד."
+    "level": "check",
+    "title": "כדאי לבדוק",
+    "reason": "תנועה יומית גדולה מהרגיל: ⁦+3.17%⁩."
   },
   "headlines": [
     {
-      "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
-      "link": "https://247wallst.com/investing/2026/12/16/your-target-date-fund-gets-safer-at-65-as-the-wsj-reports-your-brokerage-account-got-riskier-without-you-touching-it/?.tsrc=rss",
+      "title": "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/6-p-500-stocks-helped-130000823.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-16T22:28:56+00:00"
+      "date": "2026-12-17T13:00:00+00:00"
     },
     {
-      "title": "Can the Santa Claus Rally Break Its Three-Year Losing Streak?",
-      "link": "https://www.marketbeat.com/articles/can-the-santa-claus-rally-break-its-three-year-losing-streak/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "title": "Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/value-stocks-etfs-top-growth-120000643.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-16T16:30:00+00:00"
+      "date": "2026-12-17T12:00:00+00:00"
     },
     {
-      "title": "The S&P 500 Is Down Nearly 9% in a Month and Jim Cramer Has a Rule for Buying the Dip",
-      "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-down-nearly-9-in-a-month-and-jim-cramer-has-a-rule-for-buying-the-dip/?.tsrc=rss",
+      "title": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here’s What Gold Did That Year.",
+      "link": "https://247wallst.com/personal-finance/2026/12/17/2022-broke-the-rule-that-bonds-protect-you-when-stocks-fall-heres-what-gold-did-that-year/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-16T14:47:07+00:00"
+      "date": "2026-12-17T15:00:58+00:00"
     },
     {
-      "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-      "link": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
+      "title": "RSP And Gold Seldom Fall Hard Together",
+      "link": "https://www.trefis.com/stock/rsp/articles/635607/rsp-or-gold-in-11-of-12-big-falls-the-other-rose-or-lost-under-10/2026-12-17?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-16T20:37:48+00:00"
+      "date": "2026-12-17T13:52:49+00:00"
     },
     {
-      "title": "T. Rowe Price Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years",
-      "link": "https://247wallst.com/investing/2026/12/16/t-rowe-price-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/?.tsrc=rss",
+      "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+      "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-16T14:32:08+00:00"
+      "date": "2026-12-17T04:19:00+00:00"
     }
   ],
-  "updated_at": "2026-12-17T01:48:51.876952+00:00",
+  "updated_at": "2026-12-17T21:08:58.508316+00:00",
   "alerts": {}
 }
