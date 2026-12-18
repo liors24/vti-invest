@@ -2,12 +2,12 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 354.71,
-  "price_time": "2026-12-17T21:00:00+00:00",
+  "price": 359.485,
+  "price_time": "2026-12-18T20:26:54+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 3.167,
-  "change_week_pct": 2.078,
-  "change_month_pct": -1.521,
+  "change_day_pct": 1.346,
+  "change_week_pct": 3.188,
+  "change_month_pct": 0.001,
   "high_52w": 384.3,
   "history": [
     {
@@ -1013,6 +1013,10 @@
     {
       "d": "2026-12-17",
       "c": 354.71
+    },
+    {
+      "d": "2026-12-18",
+      "c": 359.485
     }
   ],
   "portfolio": {
@@ -1020,47 +1024,47 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.3643,
-    "pnl": -0.6125,
-    "pnl_pct": -6.139
+    "value": 9.4904,
+    "pnl": -0.4864,
+    "pnl_pct": -4.875
   },
   "signal": {
-    "level": "check",
-    "title": "כדאי לבדוק",
-    "reason": "תנועה יומית גדולה מהרגיל: ⁦+3.17%⁩."
+    "level": "ok",
+    "title": "אין צורך בפעולה",
+    "reason": "תנודות רגילות. האסטרטגיה לטווח ארוך לא משתנה בגלל שבוע אחד."
   },
   "headlines": [
     {
-      "title": "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/6-p-500-stocks-helped-130000823.html?.tsrc=rss",
+      "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High",
+      "link": "https://finance.yahoo.com/markets/options/articles/defined-outcome-etf-tapr-hits-163400554.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-17T13:00:00+00:00"
+      "date": "2026-12-18T16:34:00+00:00"
     },
     {
-      "title": "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
-      "link": "https://247wallst.com/investing/etf/2026/12/17/the-dows-etf-pays-monthly-its-checks-range-from-0-11-to-1-41-a-share-and-that-matters-for-retirees/?.tsrc=rss",
+      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-17T22:33:07+00:00"
+      "date": "2026-12-18T14:12:38+00:00"
     },
     {
-      "title": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here’s What Gold Did That Year.",
-      "link": "https://247wallst.com/personal-finance/2026/12/17/2022-broke-the-rule-that-bonds-protect-you-when-stocks-fall-heres-what-gold-did-that-year/?.tsrc=rss",
+      "title": "SPY Vs. VOO: The $645 Fee Gap And Taxes",
+      "link": "https://www.trefis.com/stock/spy/articles/635534/1-million-in-spy-should-you-switch-to-voo-and-save-645-a-year/2026-12-18?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-17T15:00:58+00:00"
+      "date": "2026-12-18T13:25:44+00:00"
     },
     {
-      "title": "RSP And Gold Seldom Fall Hard Together",
-      "link": "https://www.trefis.com/stock/rsp/articles/635607/rsp-or-gold-in-11-of-12-big-falls-the-other-rose-or-lost-under-10/2026-12-17?.tsrc=rss",
+      "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+      "link": "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-17T13:52:49+00:00"
+      "date": "2026-12-18T15:09:52+00:00"
     },
     {
-      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+      "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
+      "link": "https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T00:29:22+00:00"
+      "date": "2026-12-18T19:24:00+00:00"
     }
   ],
-  "updated_at": "2026-12-18T00:45:55.910729+00:00",
+  "updated_at": "2026-12-18T20:26:58.371947+00:00",
   "alerts": {}
 }
