@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 359.485,
-  "price_time": "2026-12-18T20:26:54+00:00",
+  "price": 359.78,
+  "price_time": "2026-12-18T20:58:51+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 1.346,
-  "change_week_pct": 3.188,
-  "change_month_pct": 0.001,
+  "change_day_pct": 1.429,
+  "change_week_pct": 3.272,
+  "change_month_pct": 0.083,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-18",
-      "c": 333.25
-    },
     {
       "d": "2025-12-19",
       "c": 336.22
@@ -1016,7 +1012,7 @@
     },
     {
       "d": "2026-12-18",
-      "c": 359.485
+      "c": 359.78
     }
   ],
   "portfolio": {
@@ -1024,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.4904,
-    "pnl": -0.4864,
-    "pnl_pct": -4.875
+    "value": 9.4982,
+    "pnl": -0.4786,
+    "pnl_pct": -4.797
   },
   "signal": {
     "level": "ok",
@@ -1065,6 +1061,6 @@
       "date": "2026-12-18T19:24:00+00:00"
     }
   ],
-  "updated_at": "2026-12-18T20:26:58.371947+00:00",
+  "updated_at": "2026-12-18T21:00:30.588589+00:00",
   "alerts": {}
 }
