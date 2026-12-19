@@ -2,12 +2,12 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 359.84,
-  "price_time": "2026-12-18T21:00:01+00:00",
+  "price": 359.8,
+  "price_time": "2026-12-18T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 1.446,
-  "change_week_pct": 3.29,
-  "change_month_pct": 0.1,
+  "change_day_pct": 1.435,
+  "change_week_pct": 3.278,
+  "change_month_pct": 0.089,
   "high_52w": 384.3,
   "history": [
     {
@@ -1012,7 +1012,7 @@
     },
     {
       "d": "2026-12-18",
-      "c": 359.84
+      "c": 359.8
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.4998,
-    "pnl": -0.477,
-    "pnl_pct": -4.781
+    "value": 9.4987,
+    "pnl": -0.4781,
+    "pnl_pct": -4.792
   },
   "signal": {
     "level": "ok",
@@ -1055,12 +1055,12 @@
       "date": "2026-12-18T15:09:52+00:00"
     },
     {
-      "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-      "link": "https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html?.tsrc=rss",
+      "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
+      "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T19:24:00+00:00"
+      "date": "2026-12-18T21:32:16+00:00"
     }
   ],
-  "updated_at": "2026-12-18T21:05:20.786038+00:00",
+  "updated_at": "2026-12-19T00:40:22.371527+00:00",
   "alerts": {}
 }
