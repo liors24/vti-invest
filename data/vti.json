@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 359.8,
-  "price_time": "2026-12-18T21:00:00+00:00",
+  "price": 361.91,
+  "price_time": "2026-12-21T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 1.435,
-  "change_week_pct": 3.278,
-  "change_month_pct": 0.089,
+  "change_day_pct": 0.586,
+  "change_week_pct": 5.038,
+  "change_month_pct": 2.696,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-19",
-      "c": 336.22
-    },
     {
       "d": "2025-12-22",
       "c": 337.6
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-18",
       "c": 359.8
+    },
+    {
+      "d": "2026-12-21",
+      "c": 361.91
     }
   ],
   "portfolio": {
@@ -1020,47 +1020,47 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.4987,
-    "pnl": -0.4781,
-    "pnl_pct": -4.792
+    "value": 9.5544,
+    "pnl": -0.4224,
+    "pnl_pct": -4.234
   },
   "signal": {
-    "level": "ok",
-    "title": "אין צורך בפעולה",
-    "reason": "תנודות רגילות. האסטרטגיה לטווח ארוך לא משתנה בגלל שבוע אחד."
+    "level": "check",
+    "title": "כדאי לבדוק",
+    "reason": "תנועה שבועית גדולה מהרגיל: ⁦+5.04%⁩."
   },
   "headlines": [
     {
-      "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High",
-      "link": "https://finance.yahoo.com/markets/options/articles/defined-outcome-etf-tapr-hits-163400554.html?.tsrc=rss",
+      "title": "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
+      "link": "https://www.trefis.com/stock/jepi/articles/636992/want-20-000-a-year-from-jepi-plan-on-272-000-not-178-000/2026-12-21?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T16:34:00+00:00"
+      "date": "2026-12-21T20:10:16+00:00"
     },
     {
-      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html?.tsrc=rss",
+      "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
+      "link": "https://247wallst.com/investing/2026/12/21/voo-vs-spy-one-pulled-in-about-200-billion-in-2026-the-other-got-just-422-million/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T14:12:38+00:00"
+      "date": "2026-12-21T20:02:14+00:00"
     },
     {
-      "title": "SPY Vs. VOO: The $645 Fee Gap And Taxes",
-      "link": "https://www.trefis.com/stock/spy/articles/635534/1-million-in-spy-should-you-switch-to-voo-and-save-645-a-year/2026-12-18?.tsrc=rss",
+      "title": "VGK's 9.5% Fall Was Mostly The Dollar",
+      "link": "https://www.trefis.com/stock/vgk/articles/636996/vgk-lost-94-900-per-1-million-aug-25-to-dec-11-68-300-was-the-dollar/2026-12-21?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T13:25:44+00:00"
+      "date": "2026-12-21T15:00:06+00:00"
     },
     {
-      "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
-      "link": "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/?.tsrc=rss",
+      "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T15:09:52+00:00"
+      "date": "2026-12-21T22:17:20+00:00"
     },
     {
-      "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-      "link": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/?.tsrc=rss",
+      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140638797.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-18T21:32:16+00:00"
+      "date": "2026-12-21T14:06:38+00:00"
     }
   ],
-  "updated_at": "2026-12-19T00:40:22.371527+00:00",
+  "updated_at": "2026-12-21T23:31:25.594432+00:00",
   "alerts": {}
 }
