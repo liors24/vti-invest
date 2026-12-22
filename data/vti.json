@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 361.91,
-  "price_time": "2026-12-21T21:00:00+00:00",
+  "price": 359.13,
+  "price_time": "2026-12-22T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.586,
-  "change_week_pct": 5.038,
-  "change_month_pct": 2.696,
+  "change_day_pct": -0.768,
+  "change_week_pct": 5.546,
+  "change_month_pct": 5.62,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-22",
-      "c": 337.6
-    },
     {
       "d": "2025-12-23",
       "c": 338.72
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-21",
       "c": 361.91
+    },
+    {
+      "d": "2026-12-22",
+      "c": 359.13
     }
   ],
   "portfolio": {
@@ -1020,47 +1020,47 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.5544,
-    "pnl": -0.4224,
-    "pnl_pct": -4.234
+    "value": 9.481,
+    "pnl": -0.4958,
+    "pnl_pct": -4.97
   },
   "signal": {
     "level": "check",
     "title": "כדאי לבדוק",
-    "reason": "תנועה שבועית גדולה מהרגיל: ⁦+5.04%⁩."
+    "reason": "תנועה שבועית גדולה מהרגיל: ⁦+5.55%⁩."
   },
   "headlines": [
     {
-      "title": "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
-      "link": "https://www.trefis.com/stock/jepi/articles/636992/want-20-000-a-year-from-jepi-plan-on-272-000-not-178-000/2026-12-21?.tsrc=rss",
+      "title": "Exchange-Traded Funds Down, Equity Futures Mixed Pre-Bell Tuesday as Chip Stocks Slide Amid Export Curbs",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-21T20:10:16+00:00"
+      "date": "2026-12-22T14:13:29+00:00"
     },
     {
-      "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-      "link": "https://247wallst.com/investing/2026/12/21/voo-vs-spy-one-pulled-in-about-200-billion-in-2026-the-other-got-just-422-million/?.tsrc=rss",
+      "title": "The Best ETF for a First-Time Investor: VOO and VTI Both Charge 0.03%, but One Is the Better Buy for 2027",
+      "link": "https://247wallst.com/investing/etf/2026/12/22/the-best-etf-for-a-first-time-investor-voo-and-vti-both-charge-0-03-but-one-is-the-better-buy-for-2027/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-21T20:02:14+00:00"
+      "date": "2026-12-22T13:03:54+00:00"
     },
     {
-      "title": "VGK's 9.5% Fall Was Mostly The Dollar",
-      "link": "https://www.trefis.com/stock/vgk/articles/636996/vgk-lost-94-900-per-1-million-aug-25-to-dec-11-68-300-was-the-dollar/2026-12-21?.tsrc=rss",
+      "title": "When Santa Skips Wall Street, What History Says About the January That Follows",
+      "link": "https://247wallst.com/investing/2026/12/22/when-santa-skips-wall-street-what-history-says-about-the-january-that-follows/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-21T15:00:06+00:00"
+      "date": "2026-12-22T13:04:18+00:00"
     },
     {
-      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+      "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-etfs-beat-p-120000455.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-22T00:17:46+00:00"
+      "date": "2026-12-22T12:00:00+00:00"
     },
     {
-      "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
-      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+      "title": "SDY Rose 4.3% As Stocks Fell. Crashes Were Different",
+      "link": "https://www.trefis.com/stock/sdy/articles/637342/sdy-rose-4-3-while-the-s-p-500-fell-11-6-in-2008-it-fell-as-far/2026-12-22?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-21T22:17:20+00:00"
+      "date": "2026-12-22T11:10:17+00:00"
     }
   ],
-  "updated_at": "2026-12-22T02:44:38.097037+00:00",
+  "updated_at": "2026-12-22T21:53:12.199058+00:00",
   "alerts": {}
 }
