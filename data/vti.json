@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 359.13,
-  "price_time": "2026-12-22T21:00:00+00:00",
+  "price": 362.11,
+  "price_time": "2026-12-23T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -0.768,
-  "change_week_pct": 5.546,
-  "change_month_pct": 5.62,
+  "change_day_pct": 0.055,
+  "change_week_pct": 6.422,
+  "change_month_pct": 6.497,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-23",
-      "c": 338.72
-    },
     {
       "d": "2025-12-24",
       "c": 339.88
@@ -1011,8 +1007,8 @@
       "c": 361.91
     },
     {
-      "d": "2026-12-22",
-      "c": 359.13
+      "d": "2026-12-23",
+      "c": 362.11
     }
   ],
   "portfolio": {
@@ -1020,47 +1016,47 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.481,
-    "pnl": -0.4958,
-    "pnl_pct": -4.97
+    "value": 9.5597,
+    "pnl": -0.4171,
+    "pnl_pct": -4.181
   },
   "signal": {
     "level": "check",
     "title": "כדאי לבדוק",
-    "reason": "תנועה שבועית גדולה מהרגיל: ⁦+5.55%⁩."
+    "reason": "תנועה שבועית גדולה מהרגיל: ⁦+6.42%⁩."
   },
   "headlines": [
     {
-      "title": "Exchange-Traded Funds Down, Equity Futures Mixed Pre-Bell Tuesday as Chip Stocks Slide Amid Export Curbs",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
+      "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+      "link": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-22T14:13:29+00:00"
+      "date": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "The Best ETF for a First-Time Investor: VOO and VTI Both Charge 0.03%, but One Is the Better Buy for 2027",
-      "link": "https://247wallst.com/investing/etf/2026/12/22/the-best-etf-for-a-first-time-investor-voo-and-vti-both-charge-0-03-but-one-is-the-better-buy-for-2027/?.tsrc=rss",
+      "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
+      "link": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-22T13:03:54+00:00"
+      "date": "2026-12-23T16:33:45+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+      "title": "Is RSP's Cushion Worth A Longer Wait Than SPY?",
+      "link": "https://www.trefis.com/stock/rsp/articles/637941/is-rsp-s-cushion-worth-a-longer-wait-than-spy/2026-12-23?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-23T00:30:20+00:00"
+      "date": "2026-12-23T14:40:04+00:00"
     },
     {
-      "title": "When Santa Skips Wall Street, What History Says About the January That Follows",
-      "link": "https://247wallst.com/investing/2026/12/22/when-santa-skips-wall-street-what-history-says-about-the-january-that-follows/?.tsrc=rss",
+      "title": "How Much Could You Lose In Synopsys Stock?",
+      "link": "https://www.trefis.com/stock/snps/articles/637881/how-much-could-you-lose-in-synopsys-stock/2026-12-23?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-22T13:04:18+00:00"
+      "date": "2026-12-23T14:21:01+00:00"
     },
     {
-      "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-etfs-beat-p-120000455.html?.tsrc=rss",
+      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-22T12:00:00+00:00"
+      "date": "2026-12-23T14:06:53+00:00"
     }
   ],
-  "updated_at": "2026-12-23T01:28:14.283265+00:00",
+  "updated_at": "2026-12-23T21:54:11.954960+00:00",
   "alerts": {}
 }
