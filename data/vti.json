@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 362.11,
-  "price_time": "2026-12-23T21:00:00+00:00",
+  "price": 364.72,
+  "price_time": "2026-12-24T18:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.83,
-  "change_week_pct": 5.32,
-  "change_month_pct": 1.925,
+  "change_day_pct": 0.721,
+  "change_week_pct": 2.822,
+  "change_month_pct": 3.075,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-24",
-      "c": 339.88
-    },
     {
       "d": "2025-12-26",
       "c": 339.67
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-23",
       "c": 362.11
+    },
+    {
+      "d": "2026-12-24",
+      "c": 364.72
     }
   ],
   "portfolio": {
@@ -1020,21 +1020,21 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.5597,
-    "pnl": -0.4171,
-    "pnl_pct": -4.181
+    "value": 9.6286,
+    "pnl": -0.3482,
+    "pnl_pct": -3.49
   },
   "signal": {
-    "level": "check",
-    "title": "כדאי לבדוק",
-    "reason": "תנועה שבועית גדולה מהרגיל: ⁦+5.32%⁩."
+    "level": "ok",
+    "title": "אין צורך בפעולה",
+    "reason": "תנודות רגילות. האסטרטגיה לטווח ארוך לא משתנה בגלל שבוע אחד."
   },
   "headlines": [
     {
-      "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
-      "link": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html?.tsrc=rss",
+      "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+      "link": "https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-23T12:00:00+00:00"
+      "date": "2026-12-24T15:44:33+00:00"
     },
     {
       "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
@@ -1055,12 +1055,12 @@
       "date": "2026-12-23T14:21:01+00:00"
     },
     {
-      "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
+      "title": "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+      "link": "https://247wallst.com/investing/2026/12/24/halliburton-stock-is-up-7-days-in-a-row-and-still-29-off-its-high-buy-the-dip/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-23T14:06:53+00:00"
+      "date": "2026-12-24T17:13:25+00:00"
     }
   ],
-  "updated_at": "2026-12-24T01:33:20.650111+00:00",
+  "updated_at": "2026-12-24T21:57:03.756389+00:00",
   "alerts": {}
 }
