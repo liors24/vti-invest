@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 364.72,
-  "price_time": "2026-12-24T18:00:00+00:00",
+  "price": 363.99,
+  "price_time": "2026-12-28T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": 0.721,
-  "change_week_pct": 2.822,
-  "change_month_pct": 3.075,
+  "change_day_pct": -0.2,
+  "change_week_pct": 1.165,
+  "change_month_pct": 3.055,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-26",
-      "c": 339.67
-    },
     {
       "d": "2025-12-29",
       "c": 338.39
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-24",
       "c": 364.72
+    },
+    {
+      "d": "2026-12-28",
+      "c": 363.99
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.6286,
-    "pnl": -0.3482,
-    "pnl_pct": -3.49
+    "value": 9.6093,
+    "pnl": -0.3675,
+    "pnl_pct": -3.684
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "5 Stocks That Historically Rally After Christmas",
-      "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here’s Why You Shouldn’t Use It.",
+      "link": "https://247wallst.com/investing/etf/2026/12/28/this-strategy-beat-the-market-by-almost-2-to-1-in-2026-heres-why-you-shouldnt-use-it/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-25T16:32:57+00:00"
+      "date": "2026-12-28T16:30:38+00:00"
     },
     {
-      "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
-      "link": "https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/?.tsrc=rss",
+      "title": "SPY vs. RSP: Are You Really Diversified Heading Into 2027?",
+      "link": "https://www.barchart.com/story/news/9453842/spy-vs-rsp-are-you-really-diversified-heading-into-2027?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-24T15:44:33+00:00"
+      "date": "2026-12-28T15:00:02+00:00"
     },
     {
-      "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-      "link": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/?.tsrc=rss",
+      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-23T16:33:45+00:00"
+      "date": "2026-12-29T00:19:50+00:00"
     },
     {
-      "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
-      "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss",
+      "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+      "link": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-25T20:59:03+00:00"
+      "date": "2026-12-28T21:55:07+00:00"
     },
     {
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+      "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
+      "link": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-25T20:32:44+00:00"
+      "date": "2026-12-28T18:00:05+00:00"
     }
   ],
-  "updated_at": "2026-12-26T01:19:06.954595+00:00",
+  "updated_at": "2026-12-29T01:01:29.036581+00:00",
   "alerts": {}
 }
