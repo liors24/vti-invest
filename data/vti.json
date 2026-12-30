@@ -2,18 +2,14 @@
   "status": "ok",
   "symbol": "VTI",
   "name": "Vanguard Total Stock Market ETF",
-  "price": 362.76,
-  "price_time": "2026-12-29T21:00:00+00:00",
+  "price": 359.52,
+  "price_time": "2026-12-30T21:00:00+00:00",
   "source": "Yahoo Finance",
-  "change_day_pct": -0.338,
-  "change_week_pct": 0.235,
-  "change_month_pct": 0.935,
+  "change_day_pct": -0.893,
+  "change_week_pct": 0.109,
+  "change_month_pct": -0.432,
   "high_52w": 384.3,
   "history": [
-    {
-      "d": "2025-12-30",
-      "c": 337.85
-    },
     {
       "d": "2025-12-31",
       "c": 335.27
@@ -1013,6 +1009,10 @@
     {
       "d": "2026-12-29",
       "c": 362.76
+    },
+    {
+      "d": "2026-12-30",
+      "c": 359.52
     }
   ],
   "portfolio": {
@@ -1020,9 +1020,9 @@
     "avg_price": 377.91,
     "cost": 9.9768,
     "broker": "Blink",
-    "value": 9.5769,
-    "pnl": -0.3999,
-    "pnl_pct": -4.008
+    "value": 9.4913,
+    "pnl": -0.4855,
+    "pnl_pct": -4.866
   },
   "signal": {
     "level": "ok",
@@ -1031,36 +1031,36 @@
   },
   "headlines": [
     {
-      "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/asked-chatgpt-invest-10-000-141509736.html?.tsrc=rss",
+      "title": "Here’s the 1 ETF I Would Put $1,000 Into This January",
+      "link": "https://247wallst.com/investing/etf/2026/12/30/heres-the-1-etf-i-would-put-1000-into-this-january/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-29T14:15:09+00:00"
+      "date": "2026-12-30T22:33:45+00:00"
     },
     {
-      "title": "7 ETF Investment Themes Likely to Prevail in 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/7-etf-investment-themes-likely-130000473.html?.tsrc=rss",
+      "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+      "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-29T13:00:00+00:00"
+      "date": "2026-12-30T18:17:39+00:00"
     },
     {
-      "title": "5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-etfs-beating-p-120000976.html?.tsrc=rss",
+      "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+      "link": "https://247wallst.com/investing/2026/12/30/4-sp-500-consumer-staples-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-29T12:00:00+00:00"
+      "date": "2026-12-30T16:56:49+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
+      "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+      "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-29T22:53:25+00:00"
+      "date": "2026-12-30T16:08:08+00:00"
     },
     {
-      "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
-      "link": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/?.tsrc=rss",
+      "title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
+      "link": "https://www.trefis.com/stock/schd/articles/638555/schd-or-an-s-p-500-fund-for-10-years-of-income/2026-12-30?.tsrc=rss",
       "source": "Yahoo Finance",
-      "date": "2026-12-29T21:32:32+00:00"
+      "date": "2026-12-30T13:41:19+00:00"
     }
   ],
-  "updated_at": "2026-12-30T01:55:40.158671+00:00",
+  "updated_at": "2026-12-30T22:44:20.040537+00:00",
   "alerts": {}
 }
